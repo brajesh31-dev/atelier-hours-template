@@ -29,7 +29,7 @@ Chrome is started with a temporary local profile and a loopback server, not a re
 
 Expected coverage: 13 pages × 3 widths × 2 motion modes = 78 actual route combinations. Additional interaction tests exercise class and schedule filter intersections, empty reset, direct query state, native keyboard selection, overlapping choices rejected, touching/different-day choices accepted, total time, cross-route persistence, remove/clear, trusted mobile touch, Escape focus and invalid-storage recovery. Network and browser errors are checked, and actual downloads are denied.
 
-Current local result: pure model, synthetic DOM, static/deterministic and HTTP preview all pass. The local Chromium executable is absent even though its launcher is present; actual browser run remains pending hosted CI. No browser installer or workaround was attempted.
+Current local result: pure model, synthetic DOM, static/deterministic and HTTP preview all pass. The local Chromium executable is absent even though its launcher is present; no local browser pass is claimed and no installer workaround was attempted. The exact hosted [Pages run 52213878598](https://github.com/brajesh31-dev/atelier-hours-template/actions/runs/52213878598) at `029bd58a72e207c1928af1b043ad382c6530ddeb` passed all 78 actual route/viewport/motion combinations plus the real interaction checks. All 12 canonical URLs, robots and sitemap were served byte-for-byte; a deliberate missing route returned the exact custom 404 page. [CodeQL](https://github.com/brajesh31-dev/atelier-hours-template/actions/runs/52213878446) passed; actual four security lists had no open findings.
 
 ## Troubleshooting
 
