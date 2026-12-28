@@ -1,0 +1,76 @@
+{
+  "brand": "Atelier Hours",
+  "edition": "Study edition 01",
+  "base_url": "https://brajesh31-dev.github.io/atelier-hours-template/",
+  "tagline": "Make room for making.",
+  "intro": "A fictional three-day paper and design workshop almanac. Browse six visual studies, compare twelve example sessions and assemble a personal practice agenda. This is a template, not a real programme or bookable course.",
+  "days": [
+    {"date":"2027-02-05","label":"Friday · 05 February","headline":"Find the mark."},
+    {"date":"2027-02-06","label":"Saturday · 06 February","headline":"Test the system."},
+    {"date":"2027-02-07","label":"Sunday · 07 February","headline":"Put it together."}
+  ],
+  "classes": [
+    {
+      "slug":"paper-rhythm","number":"01","title":"Paper Rhythm","category":"Paper","level":"Intro","summary":"Arrange ordinary paper shapes into a balanced visual rhythm.",
+      "description":"This fictional study explores how negative space, repetition and a small change of scale can make a simple page feel alive. The focus is composition rather than technical craft equipment.",
+      "outcome":"A set of three paper-layout studies and a written note about the strongest composition.",
+      "materials":"Pre-cut paper shapes, a plain sheet, a pencil or digital drawing tools. No specialist tools are required in the example.",
+      "access":"Shapes may be moved digitally or physically. A participant can work with larger shapes and describe the arrangement instead of cutting.",
+      "steps":[{"title":"Read the field","text":"Compare two empty margins and decide which area has the stronger visual emphasis."},{"title":"Change one thing","text":"Arrange the same few shapes in three ways while varying only scale or spacing."},{"title":"Name the decision","text":"Choose one arrangement and describe what the change contributed to the rhythm."}]
+    },
+    {
+      "slug":"colour-index","number":"02","title":"Colour Index","category":"Colour","level":"Intro","summary":"Create a compact colour family from three sample swatches.",
+      "description":"A fictional colour exercise in which neutral paper, a strong accent and one supporting colour form a repeatable palette. The goal is to notice relationships rather than claim a universal colour rule.",
+      "outcome":"An annotated palette card with three swatches and a legibility comparison.",
+      "materials":"Pre-made paper colour samples or a digital colour picker. No pigments, solvents or mixing chemicals are used.",
+      "access":"Each swatch can be labelled by name or hex value so the observation does not rely on colour perception alone.",
+      "steps":[{"title":"Choose a ground","text":"Select a neutral sample and compare how the accent looks beside it."},{"title":"Set a ratio","text":"Try one composition with a dominant neutral and another with equal proportions."},{"title":"Check the words","text":"Place a short label on each sample and discuss whether it remains easy to read."}]
+    },
+    {
+      "slug":"fold-study","number":"03","title":"Fold Study","category":"Paper","level":"Intro","summary":"Explore an illustrated fold sequence and the reading order it creates.",
+      "description":"A fictional paper study considers how a flat sheet can become a small sequence of surfaces. The example uses printed or digital folding diagrams, not binding machinery.",
+      "outcome":"A labelled four-panel miniature publication concept.",
+      "materials":"Ordinary paper or digital diagrams; pre-folded examples are equally useful.",
+      "access":"The panel sequence may be arranged as images or text without manipulating paper.",
+      "steps":[{"title":"Look at the sequence","text":"Trace the order in which four panels are encountered."},{"title":"Try a different order","text":"Rearrange the panel labels and compare how the story changes."},{"title":"Finish the model","text":"Write one sentence for each panel and check that the sequence makes sense."}]
+    },
+    {
+      "slug":"letter-atlas","number":"04","title":"Letter Atlas","category":"Type","level":"Practice","summary":"Build a legible hierarchy using one family of letters.",
+      "description":"A fictional lettering study begins with one headline, a supporting sentence and a small label. The exercise compares size, alignment and weight without tying the result to a specific paid font.",
+      "outcome":"Two contrasting headline arrangements and a compact type hierarchy reference.",
+      "materials":"Paper labels, ordinary pencils or local digital text tools. Use fonts you are authorised to use.",
+      "access":"Choose comfortable font sizes and read the hierarchy aloud or in a screen-reader-friendly text order.",
+      "steps":[{"title":"Choose the hierarchy","text":"Identify which words should be encountered first, second and last."},{"title":"Set two arrangements","text":"Compare an aligned stack with a more open typographic field."},{"title":"Compare readability","text":"Evaluate the headings at a smaller scale and revise the least legible label."}]
+    },
+    {
+      "slug":"repeat-room","number":"05","title":"Repeat Room","category":"Pattern","level":"Practice","summary":"Find a repeat motif and compare three different spacings.",
+      "description":"A fictional pattern study uses simple tile shapes to explore repeat and interruption. It is an abstract design exercise, not a real architectural or manufacturing plan.",
+      "outcome":"A three-part pattern strip showing compact, open and interrupted repeats.",
+      "materials":"Pre-cut shape tiles, a printed grid or a digital drawing surface.",
+      "access":"Use large tiles and a simple numbered grid; verbal descriptions of the repeat are equally valid.",
+      "steps":[{"title":"Pick the tile","text":"Choose a simple abstract shape with a recognisable orientation."},{"title":"Test three gaps","text":"Repeat it at three spacings and preserve the alignment between rows."},{"title":"Interrupt the rhythm","text":"Change a single tile or gap and compare the resulting emphasis."}]
+    },
+    {
+      "slug":"surface-notes","number":"06","title":"Surface Notes","category":"Colour","level":"Practice","summary":"Document visual texture without relying on a photograph.",
+      "description":"A fictional editorial study compares abstract line, dot and hatch patterns and their labels. It focuses on observation and documentation rather than real material measurement.",
+      "outcome":"A small indexed collection of original texture studies with concise annotations.",
+      "materials":"Pre-drawn patterns on paper or a local drawing surface; no real samples or substances are needed.",
+      "access":"Pair each visual texture with a plain-language description and a consistent index.",
+      "steps":[{"title":"Describe the difference","text":"Compare line density, direction and spacing using plain words."},{"title":"Make a sample index","text":"Assign a neutral label to each of three patterns."},{"title":"Write the margin note","text":"Describe which pattern feels dense or open without claiming scientific measurement."}]
+    }
+  ],
+  "sessions": [
+    {"id":"fri-rhythm","class":"paper-rhythm","date":"2027-02-05","start":"10:00","end":"11:30"},
+    {"id":"fri-colour","class":"colour-index","date":"2027-02-05","start":"11:00","end":"12:15"},
+    {"id":"fri-fold","class":"fold-study","date":"2027-02-05","start":"11:30","end":"12:45"},
+    {"id":"fri-letter","class":"letter-atlas","date":"2027-02-05","start":"14:00","end":"15:30"},
+    {"id":"sat-repeat","class":"repeat-room","date":"2027-02-06","start":"09:30","end":"11:00"},
+    {"id":"sat-surface","class":"surface-notes","date":"2027-02-06","start":"10:30","end":"11:45"},
+    {"id":"sat-rhythm","class":"paper-rhythm","date":"2027-02-06","start":"11:00","end":"12:30"},
+    {"id":"sat-colour","class":"colour-index","date":"2027-02-06","start":"13:30","end":"14:45"},
+    {"id":"sun-letter","class":"letter-atlas","date":"2027-02-07","start":"10:00","end":"11:30"},
+    {"id":"sun-fold","class":"fold-study","date":"2027-02-07","start":"10:30","end":"11:45"},
+    {"id":"sun-repeat","class":"repeat-room","date":"2027-02-07","start":"11:30","end":"13:00"},
+    {"id":"sun-surface","class":"surface-notes","date":"2027-02-07","start":"14:00","end":"15:15"}
+  ]
+}
