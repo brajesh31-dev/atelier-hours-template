@@ -12,6 +12,8 @@ The pinned workflow generates and validates the site, runs pure model, synthetic
 
 Enable GitHub Pages with GitHub Actions as the source only once authorized. A successful run for the intended main SHA is necessary to claim a live site. Check every canonical route and actual interaction before reporting completion.
 
+The [live development preview](https://brajesh31-dev.github.io/atelier-hours-template/) passed the initial [hosted gate](https://github.com/brajesh31-dev/atelier-hours-template/actions/runs/52213878598); all 12 canonical pages matched generated output byte-for-byte. The reusable source release remains withheld pending specific owner approval. No licence grant is made by the preview.
+
 ## Search and social metadata
 
 The generated ordinary pages each have a title, description, canonical URL, Open Graph title/description/image and basic WebPage structured data. Sitemap entries and canonical URLs derive from the same configured base URL. Robots links to that sitemap; the error page is not indexed.
