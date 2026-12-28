@@ -1,0 +1,18 @@
+name: Template improvement
+description: Propose a useful original catalogue, scheduling or accessibility improvement.
+title: "[Enhancement]: "
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: User goal, current limitation and desired result
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Local-only data boundary and accessibility considerations
+  - type: textarea
+    id: rights
+    attributes:
+      label: Original or authorised asset provenance, if relevant
