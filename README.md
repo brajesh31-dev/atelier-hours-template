@@ -4,7 +4,7 @@
 
 ![Paper Rhythm — original illustrated example study](src/assets/paper-rhythm.svg)
 
-> **Local candidate status:** This is a fictional educational template, not a real programme or available course. All descriptions and dates are illustrative. The planner selects example sessions in a browser-local list only; it does not reserve a seat, register a participant, accept payment, send an email or request personal data. Local tests pass; actual hosted browser/Pages and CodeQL verification remain pending.
+> **[Live development preview](https://brajesh31-dev.github.io/atelier-hours-template/):** This is a fictional educational template, not a real programme or available course. All descriptions and dates are illustrative. The planner selects example sessions in a browser-local list only; it does not reserve a seat, register a participant, accept payment, send an email or request personal data. Local tests, hosted browser verification, Pages deployment and CodeQL passed. The original-code licence remains pending; this preview confers no redistribution grant.
 
 ## Contents
 
@@ -126,7 +126,7 @@ The system uses system fonts, high-contrast colour tokens, meaningful labels, na
 
 Without JavaScript, all content, class details and the complete model timetable are available. The interactive filters and selection buttons stay hidden rather than appearing to work when no behavior is available. The agenda page explains the JavaScript requirement.
 
-See [Visual design](docs/DESIGN.md) and [Accessibility](docs/ACCESSIBILITY.md). Accessibility and visual conformance are not claimed without the actual hosted browser gate and manual assistive-technology review.
+See [Visual design](docs/DESIGN.md) and [Accessibility](docs/ACCESSIBILITY.md). The hosted browser gate passed and the live homepage was visually inspected. Formal accessibility conformance and independent manual assistive-technology certification are not claimed.
 
 ## Publishing and security
 
@@ -146,7 +146,7 @@ This development preview intentionally has no current licence grant. The owner r
 - **Determinism:** two independent generated builds are byte-identical to the supplied site.
 - **Local HTTP:** all 27 generated files served byte-identically through a loopback preview.
 
-The actual CDP matrix is supplied for 78 route/viewport/motion combinations (13 routes × 930/390/320 px × both motion preferences), plus real class/schedule filter actions, trusted keyboard and touch selection, overlap/adjacent/different-day cases, persistent agenda, total, remove/clear, invalid-storage repair, mobile menu and error pages. No external network, actual download, media or communication is permitted. Browser execution remains pending because the existing local Chrome binary is absent. No installer workaround was attempted.
+The actual CDP matrix is supplied for 78 route/viewport/motion combinations (13 routes × 930/390/320 px × both motion preferences), plus real class/schedule filter actions, trusted keyboard and touch selection, overlap/adjacent/different-day cases, persistent agenda, total, remove/clear, invalid-storage repair, mobile menu and error pages. No external network, actual download, media or communication is permitted. The local Chrome binary is absent; no installer workaround was attempted and no local browser pass is claimed. The [actual hosted Pages gate](https://github.com/brajesh31-dev/atelier-hours-template/actions/runs/52213878598) passed all 78 route/viewport/motion combinations and required native interactions at exact commit `029bd58a72e207c1928af1b043ad382c6530ddeb`. All twelve canonical production URLs returned HTTP 200, byte-identical to generated pages, as did robots/sitemap; an unknown URL returned HTTP 404 with the exact error page. [CodeQL](https://github.com/brajesh31-dev/atelier-hours-template/actions/runs/52213878446) passed and all four actual security alert lists had zero open findings.
 
 ## Repository map
 
